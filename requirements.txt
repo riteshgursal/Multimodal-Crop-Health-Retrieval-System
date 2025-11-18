@@ -1,0 +1,6 @@
+torch.nn
+torchvision
+TensorFlow
+keras
+PyTorch
+OpenCV
